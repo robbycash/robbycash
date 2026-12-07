@@ -7,7 +7,7 @@ Mich interessiert, wie wir Entscheidungen treffen, wenn Maschinen überzeugend a
 - **Superintelligenz** · Woran würden wir erkennen, dass ein KI-System in einem unbekannten Kontext zuverlässig urteilt? Mich interessiert, wie sich solche Annahmen überprüfen lassen.
 - **Social Engineering** · Was passiert mit unserem Urteil, wenn eine Nachricht vertraut klingt und eine schnelle Entscheidung verlangt? Mein Schwerpunkt liegt auf Aufklärung und alltagstauglicher Prävention.
 
-### Geplante Vorhaben
+## Geplante Vorhaben
 
 | Vorhaben | Leitfrage |
 | --- | --- |
